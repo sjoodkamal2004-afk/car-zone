@@ -1,0 +1,244 @@
+body {
+	font-family:'Readex Pro', sans-serif;
+	margin:0;
+	height:10000px;
+	background:#f4f3f5;
+}
+
+a{text-decoration:none;}
+
+/**GLOBAL classes**/
+.container{width:80%;margin:auto;}
+
+.d-flex{display:flex;}
+
+.justify-content{justify-content:space-between}
+
+.align-item{align-items:center;}
+
+.reset-ul{padding:0 ;margin:0 ;list-style:none}
+
+.btn-link {
+	background-color: #05182A;
+    padding: 10px 15px;
+    color: white;
+	display:flex;
+	align-items:center;
+	display:inline-flex;
+	}
+.btn-link svg {margin-right:5px;}	
+
+.text-center {text-align:center;}
+
+
+/**Start header**/
+.header{
+	padding:30px;
+	background:#f4f3f5;
+}
+.header .menu ul li a{
+	margin-right:15px;
+	color:#838383;
+}
+
+.header .menu ul li a:hover{color:#000;}
+
+
+.hero{
+	position:relative;
+
+}
+
+.hero h1{
+	font-size: 50px;
+	color: #05182A;
+
+}
+
+.hero p{
+	margin-bottom:30px;
+}
+
+.hero .pics .img-1{
+	width:90%;	
+}
+.hero .pics .img-2{ 
+    position: absolute;
+    bottom: -100px;
+    right: -20px;
+	width: 25%;
+}
+
+.hero .discover-more:hover {
+	Background:#f4f3f5;
+	border:solid 1px #05182A;
+	color:#05182A;
+	transition:all .5s ease;
+}
+
+.user{
+	margin-top:200px;
+	background:url(../img/Background.png);
+	background-repeat: no-repeat;
+    background-size: cover;
+	padding:50px;
+	}
+	
+.user p{
+	color:white;
+	margin-top:100px;
+	line-height:35px;
+}	
+	
+.container{gap:100px;}
+
+.user img {width: 400px;}
+
+.social-media   {padding: 70px 0;transition:all .5s ease;}
+
+
+
+.container{  position:relative;}
+
+
+
+
+.testimonial .photo img {
+	position: absolute;
+    top:70px;
+    width: 385px;
+	transition:all .5s ease;
+	margin-left:55px;
+}
+
+
+.testimonial .photo img:hover {top:-70px;}
+
+
+.testimonial .say {
+	margin-top: 70px;
+}
+
+.testimonial .say p{
+	color:#05182A;
+	font-size: 40px;
+	}  
+
+.testimonial .say span{
+	color:#838383;
+    margin-top:30px;
+	display:block;
+	transition:all .5s ease;
+}
+
+.testimonial .say span:hover{color:#bd6db9;}
+
+
+.marketing{
+	margin-top:400px;
+	Background:url(../img/7e96e08bed28e383b0dcc102efa6d317.jpg);
+	Background-repeat:no-repeat;
+	background-size: cover;
+	padding:130px 0;
+	background-position: center;
+	overflow:hidden;
+	
+}
+
+.marketing h2{
+	font-size:40px;
+	color: #05182A;
+	
+}
+
+.container{
+	box-sizing: border-box;
+	margin: auto;
+	
+}
+
+.our-options {margin-top:150px;}
+
+.our-options .option{
+	box-shadow: 0 0 8px #00000045;
+}
+
+.our-options .option .content{
+	padding:25px;
+	color:#05182A;
+}
+
+.our-options .option .content h2 {margin-top: 0;}
+
+.down{
+	margin-top: 70px;
+}
+
+.group-2{margin-top:100px;}
+
+.our-options .title{
+	font-size:40px;
+}
+
+.products{
+	margin-top:200px;
+	background: #d9dbe2;
+	
+}
+
+
+.right-side-imgs{
+	gap:50px;
+}
+
+.details{
+	margin-top:200px;
+}
+
+.details h3 {
+	font-size:40px;
+}
+
+.details p{
+	margin-bottom:35px;
+}
+.Click-to-learn-more{transition:all .5s ease;}
+.Click-to-learn-more:hover{
+	color:#05182A;
+	background-color:#d9dbe2;
+	border:solid 1px #05182A;
+}
+
+.contact{
+	background-color:#05182A;
+	height: 400px;
+}
+.our-options .container {
+    gap: 100px;
+    justify-content: center;
+}
+
+
+.random{padding-top:50px;}
+
+.contact h3{
+	color:white;
+	font-size:40px;
+}
+
+.contact-me{
+	color:#05182A;
+	background-color:#d9dbe2;
+	border:solid 1px #05182A;
+	transition:all .5s ease;
+}
+
+.contact-me:hover{
+	color:#d9dbe2;
+	background-color:#05182A;
+	border:solid 1px #d9dbe2;
+}
+
+.footer{
+	background: #d9dbe2;
+}
